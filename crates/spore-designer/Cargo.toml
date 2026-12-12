@@ -13,7 +13,7 @@ publish.workspace = true
 
 [dependencies]
 spore-core = { workspace = true }
-game-toolkit = { version = "0.11", features = ["ui"] }
+game-toolkit = { version = "0.14", features = ["ui"] }
 image = { version = "0.25", default-features = false, features = ["png"] }
 ron = { workspace = true }
 serde = { workspace = true }
